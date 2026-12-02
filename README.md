@@ -1,6 +1,6 @@
 # [📈 Live Status](https://must.github.io/upptime): <!--live status--> **🟩 All systems operational**
 
-This repository contains the open-source uptime monitor and status page for [Mustapha Ben Chaaben](https://benchaaben.com), powered by [Upptime](https://github.com/upptime/upptime).
+This repository contains the open-source uptime monitor and status page for [Mbarara University of Science and Technology](https://www.must.ac.ug) Systems, powered by [Upptime](https://github.com/upptime/upptime).
 
 [![Uptime CI](https://github.com/must-icts/uptimes/workflows/Uptime%20CI/badge.svg)](https://github.com/must-icts/uptimes/actions/workflows/uptime.yml)
 [![Response Time CI](https://github.com/must-icts/uptimes/workflows/Response%20Time%20CI/badge.svg)](https://github.com/must-icts/uptimes/actions/workflows/response-time.yml)
