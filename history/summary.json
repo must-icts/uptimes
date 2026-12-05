@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1564,
-    "timeDay": 1648,
-    "timeWeek": 1642,
-    "timeMonth": 1679,
-    "timeYear": 1564,
+    "time": 1565,
+    "timeDay": 1534,
+    "timeWeek": 1643,
+    "timeMonth": 1515,
+    "timeYear": 1565,
     "dailyMinutesDown": {}
   },
   {
@@ -22,21 +22,22 @@
     "url": "https://vle.must.ac.ug",
     "icon": "https://icons.duckduckgo.com/ip3/vle.must.ac.ug.ico",
     "slug": "vle",
-    "status": "up",
+    "status": "down",
     "uptime": "99.32%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.71%",
-    "uptimeMonth": "98.78%",
+    "uptimeDay": "98.97%",
+    "uptimeWeek": "94.57%",
+    "uptimeMonth": "98.75%",
     "uptimeYear": "99.32%",
     "time": 1780,
-    "timeDay": 1430,
+    "timeDay": 1301,
     "timeWeek": 1577,
-    "timeMonth": 1566,
+    "timeMonth": 1565,
     "timeYear": 1780,
     "dailyMinutesDown": {
       "2026-09-07": 223,
       "2026-10-18": 522,
-      "2026-11-29": 533
+      "2026-11-29": 533,
+      "2026-12-05": 15
     }
   },
   {
@@ -44,16 +45,16 @@
     "url": "https://elib.must.ac.ug",
     "icon": "https://icons.duckduckgo.com/ip3/elib.must.ac.ug.ico",
     "slug": "library",
-    "status": "up",
-    "uptime": "96.38%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.76%",
-    "uptimeMonth": "98.79%",
-    "uptimeYear": "96.38%",
+    "status": "down",
+    "uptime": "96.40%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "94.66%",
+    "uptimeMonth": "98.77%",
+    "uptimeYear": "96.40%",
     "time": 4163,
-    "timeDay": 1574,
+    "timeDay": 1431,
     "timeWeek": 1694,
-    "timeMonth": 7210,
+    "timeMonth": 7382,
     "timeYear": 4163,
     "dailyMinutesDown": {
       "2026-08-16": 18,
@@ -65,7 +66,8 @@
       "2026-09-25": 1115,
       "2026-10-18": 517,
       "2026-10-26": 239,
-      "2026-11-29": 528
+      "2026-11-29": 528,
+      "2026-12-05": 10
     }
   },
   {
@@ -73,20 +75,21 @@
     "url": "https://ir.must.ac.ug",
     "icon": "https://icons.duckduckgo.com/ip3/ir.must.ac.ug.ico",
     "slug": "ir",
-    "status": "up",
+    "status": "down",
     "uptime": "99.42%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.81%",
-    "uptimeMonth": "98.81%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "94.76%",
+    "uptimeMonth": "98.79%",
     "uptimeYear": "99.42%",
     "time": 2945,
-    "timeDay": 1988,
+    "timeDay": 1660,
     "timeWeek": 2432,
-    "timeMonth": 2143,
+    "timeMonth": 2133,
     "timeYear": 2945,
     "dailyMinutesDown": {
       "2026-10-18": 513,
-      "2026-11-29": 523
+      "2026-11-29": 523,
+      "2026-12-05": 5
     }
   },
   {
@@ -94,22 +97,23 @@
     "url": "https://journals.must.ac.ug",
     "icon": "https://icons.duckduckgo.com/ip3/journals.must.ac.ug.ico",
     "slug": "journals",
-    "status": "up",
+    "status": "down",
     "uptime": "98.74%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.86%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "94.85%",
     "uptimeMonth": "98.82%",
     "uptimeYear": "98.74%",
     "time": 1666,
-    "timeDay": 1615,
+    "timeDay": 1312,
     "timeWeek": 1619,
-    "timeMonth": 1554,
+    "timeMonth": 1551,
     "timeYear": 1666,
     "dailyMinutesDown": {
       "2026-10-07": 721,
       "2026-10-06": 490,
       "2026-10-18": 508,
-      "2026-11-29": 519
+      "2026-11-29": 519,
+      "2026-12-05": 0
     }
   },
   {
@@ -124,9 +128,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 590,
-    "timeDay": 598,
-    "timeWeek": 596,
-    "timeMonth": 562,
+    "timeDay": 522,
+    "timeWeek": 590,
+    "timeMonth": 557,
     "timeYear": 590,
     "dailyMinutesDown": {}
   }
